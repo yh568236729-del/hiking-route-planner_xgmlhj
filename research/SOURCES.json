@@ -1,0 +1,212 @@
+[
+  {
+    "id": "camp-policy",
+    "title": "香港政府 · 指定营地预约政策答复（2026-03-18）",
+    "url": "https://www.info.gov.hk/gia/general/202603/18/P2026031800381.htm",
+    "note": "除荃锦外指定营地先到先得；两处选定营地网页未列收费金额；不等于为未来出行日预留营位",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "basemap",
+    "title": "香港地政总署 · 地形底图API及使用条款",
+    "url": "https://portal.csdi.gov.hk/csdi-webpage/apidoc/TopographicMapAPI",
+    "note": "采用新域名mapapi.hkmapservice.gov.hk；地图面展示官方标志及版权，在线按需请求，不提供底图离线包",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "trails",
+    "title": "漁护署 · 郊野公园远足径原始坐标",
+    "url": "https://portal.csdi.gov.hk/server/rest/services/common/afcd_rcd_1665568199103_4360/FeatureServer/0",
+    "note": "官方开放数据；WGS84，未手绘路线",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "camp-points",
+    "title": "漁护署 · 指定营地坐标",
+    "url": "https://portal.csdi.gov.hk/server/rest/services/common/afcd_rcd_1635133060194_82554/FeatureServer/0",
+    "note": "参考点不是营区界线或预留营位",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "toilets",
+    "title": "漁护署 · 厕所设施坐标",
+    "url": "https://portal.csdi.gov.hk/server/rest/services/common/afcd_rcd_1635136427551_29173/FeatureServer/0",
+    "note": "设施记录不保证当日开放",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "water",
+    "title": "漁护署 · 加水站坐标",
+    "url": "https://portal.csdi.gov.hk/server/rest/services/common/afcd_rcd_1635133835075_48993/FeatureServer/0",
+    "note": "营地溪流与饮用水加水站分别处理",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "water-page",
+    "title": "漁护署 · 加水站与维修入口",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_rec/cou_vis_wfs.html",
+    "note": "网页更新2026-11-18；按出发前公告复查",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "camp-list",
+    "title": "漁护署 · 指定露营地点名录及规则",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/cou_vis_cam_cam.html",
+    "note": "只在指定营区内扎营；不能据此保证有位",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "long-ke",
+    "title": "漁护署 · 浪茄湾营地",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/cou_vis_cam_14_LongKeWan.html",
+    "note": "旱厕、季节性溪涧；网页营地类型与旧开放数据容量不一致，以网页和现场为准",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "pak-tam-au",
+    "title": "漁护署 · 北潭凹营地",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/cou_vis_cam_12_PakTamAu.html",
+    "note": "小型；旱厕；营地有季节性溪涧",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "sai-wan",
+    "title": "漁护署 · 西湾营地及士多",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/cou_vis_cam_13_saiwan.html",
+    "note": "营地在北面；近士多南面沙滩不是营地",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "ham-tin",
+    "title": "漁护署 · 咸田湾营地",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/cou_vis_cam_40_HamTinWan.html",
+    "note": "厕所距营地约200米；列有水喉但不等于可直接饮用",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "wong-shek",
+    "title": "漁护署 · 黄石营地",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/cou_vis_cam_11_WongShek.html",
+    "note": "第二晚交通备选；小型、标准厕所、水喉",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "notices",
+    "title": "郊野乐行 · 最新设施公告",
+    "url": "https://www.hiking.gov.hk/news/",
+    "note": "查询当天仍列浪茄及东坝局部围封公告",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "diversion",
+    "title": "浪茄 M021 施工与改道原图",
+    "url": "https://www.hiking.gov.hk/console/public/uploads/news/6850ba022cbf9.pdf",
+    "note": "局部围封；改道按现场指示，不能当全营关闭",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "camp-map-longke",
+    "title": "浪茄湾官方营地位置图",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/files/m16.pdf",
+    "note": "官方位置示意图，须结合最新围封图及现场营区标志",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "camp-map-paktamau",
+    "title": "北潭凹官方营地位置图",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_cam/cou_vis_cam_cam/files/m13.pdf",
+    "note": "官方位置图，营区在支线台阶上方",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "route-map1",
+    "title": "漁护署 · 一段路线图",
+    "url": "https://www.hiking.gov.hk/console/public/uploads/promote/5d650a2968aad.pdf",
+    "note": "10.6公里；北潭涌至浪茄",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "route-map2",
+    "title": "漁护署 · 二段路线图",
+    "url": "https://www.hiking.gov.hk/console/public/uploads/others/file/5f698e5436c751c1ee74256aaaa8ac6890119598.pdf",
+    "note": "13.5公里；浪茄至北潭凹",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "routing",
+    "title": "FOSSGIS Valhalla · OpenStreetMap 步行路由",
+    "url": "https://valhalla.openstreetmap.de/",
+    "note": "支线路由非实地勘测；查阅日期2026-11-27；©OpenStreetMap contributors, ODbL",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "terrain",
+    "title": "Mapzen / AWS Terrain Tiles",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "note": "真实高程用于地形与估算剖面，不是GPS实测海拔",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "terrain-license",
+    "title": "地形数据来源及署名",
+    "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "note": "全球SRTM/GMTED2010 courtesy of USGS；ETOPO1 courtesy of NOAA",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "photo",
+    "title": "咸田湾与蚺蛇尖照片 · Quince Pan",
+    "url": "https://commons.wikimedia.org/wiki/File:Ham_Tin_Wan_and_Sharp_Peak.jpg",
+    "note": "2017-01-10，CC BY-SA 4.0；使用Neihou缩小转码版本，历史景观照片不代表营地现况",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "safety",
+    "title": "漁护署 · 郊野公园远足安全指引",
+    "url": "https://www.afcd.gov.hk/tc_chi/country/cou_vis/cou_vis_gac/cou_wha_whe_sat.html",
+    "note": "出行前核对官方天气、设施及应急建议；紧急求助999，预先了解HKSOS",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "weather",
+    "title": "香港天文台",
+    "url": "https://www.hko.gov.hk/tc/",
+    "note": "未指定日期，不生成当日预报或日落时间",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "community-youtube",
+    "title": "YouTube · 四日三夜全走第一天经验",
+    "url": "https://www.youtube.com/watch?v=atjpnKzSaRc",
+    "note": "取得公开索引中的详细描述；原页抓取限流，未取得字幕或观看视频；仅作体验旁证",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "community-bilibili",
+    "title": "B站 · 中国顶级徒步路线系列：麦理浩径",
+    "url": "https://www.bilibili.com/video/BV14zBCBFEzN/",
+    "note": "取得索引描述；原页412，未取得字幕；其中牛湖墩/北潭凹叫法和营地分类须服从官方",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "community-douyin",
+    "title": "抖音 · 徒步麦理浩径全答疑",
+    "url": "https://www.douyin.com/video/7470523168109677861",
+    "note": "取得公开文字转录片段：海边风、分层衣物；不是官方路线或设施保证",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "ferry",
+    "title": "运输署 · 公众渡轮资料",
+    "url": "https://www.td.gov.hk/tc/transport_in_hong_kong/public_transport/ferries/service_details/index.html",
+    "note": "赤径街渡依班次和海况；不能当作随到随走的兜底",
+    "checkedAt": "2026-11-27"
+  },
+  {
+    "id": "bus",
+    "title": "九巴 · 路线及班次查询",
+    "url": "https://search.kmb.hk/KMBWebSite/",
+    "note": "北潭凹94往西贡/黄石，班次以当日运营方为准",
+    "checkedAt": "2026-11-27"
+  }
+]

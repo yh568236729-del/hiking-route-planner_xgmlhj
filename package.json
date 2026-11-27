@@ -1,0 +1,26 @@
+{
+  "name": "maclehose-field-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "verify:content": "node qa/content-check.mjs",
+    "verify:browser": "node qa/browser-check.mjs",
+    "verify:selftest": "node qa/selftest.mjs",
+    "verify:portability": "node qa/portability-check.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "6.19.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "fast-xml-parser": "5.12.1",
+    "pdfjs-dist": "6.5.438",
+    "playwright": "1.65.1",
+    "pngjs": "7.0.0",
+    "vite": "8.4.0"
+  }
+}
