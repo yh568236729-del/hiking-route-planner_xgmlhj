@@ -1,5 +1,11 @@
 # 山海走营 · 麦理浩径一二段
 
+**免费分享网址：[打开手机攻略](https://yh568236729-del.github.io/hiking-route-planner_xgmlhj/)**
+
+源码在`main`分支，已构建静态文件在`gh-pages`分支。2026-11-27已完成GitHub Pages发布，内容校验与构建CI通过；分享地址的360/390/430/1440px、真实DEM三维和故障降级验收通过，skipped=0。
+
+这是先采用的免费分享方案，不需要另买域名或开通云账号。当前环境可访问；尚未取得中国大陆各运营商的直连测量结果，不能保证所有地区稳定打开。网页运行不依赖Google、在线字体或GitHub/raw资源；首次加载后的路书和GPX可离线查看。
+
 为3人制作的手机走营攻略：D1 11:00北潭涌起步，两天完成完整一、二段，两晚以浪茄湾、北潭凹官方指定营地为主选，D3早晨离开。真实DEM三维、8048点官方路线、33处设施/补给点、营地支线、海拔剖面和离线路书。
 
 此版本可以部署到独立域名根目录，也可以部署到GitHub Pages项目子目录。CSS、JS、照片、轨迹、DEM均随站点部署；不依赖Google、在线字体或运行时GitHub/raw域名资源。唯一在线底图依赖为香港地政总署官方API；外部点位定位为高德URI，显式使用WGS84坐标参数。
@@ -18,7 +24,7 @@ npm run preview
 
 部署产物在`dist/`。Vite使用相对base，根目录/子目录均可；Service Worker按站点路径划分缓存和作用域，不删除同一域名下其他项目的缓存。
 
-## 面向中国大陆的正式托管
+## 可选：面向中国大陆的正式托管
 
 [导入此仓库到腾讯云EdgeOne Pages](https://console.cloud.tencent.com/edgeone/pages/new?repository-url=https%3A%2F%2Fgithub.com%2Fyh568236729-del%2Fhiking-route-planner_xgmlhj)
 
@@ -40,11 +46,15 @@ npm run preview
 
 ## GitHub Pages备用部署
 
-1. 仓库Settings → Pages → Source选择GitHub Actions。
-2. Actions运行`Publish GitHub Pages backup`工作流。
-3. 以成功部署任务返回的实际URL为准；候选地址为`https://yh568236729-del.github.io/hiking-route-planner_xgmlhj/`，配置完成前它不代表已上线。
+本仓库现已采用`gh-pages`分支根目录发布，分享地址见页面顶部。`main`推送只触发内容检查及构建，未声明它会自动更新网页；更新网页还需要发布新的`gh-pages`静态文件。
 
-此备用地址不视为“中国大陆稳定访问”的验收结论。常规CI只做内容检查与构建，不会在未配置Pages时自动触发失败的发布。
+如果改用仓库内的手动Actions发布：
+
+1. 仓库Settings → Pages → Source切换为GitHub Actions。
+2. Actions运行`Publish GitHub Pages backup`工作流，使用最新main源码构建发布。
+3. 等待真实部署成功，再访问返回的URL。
+
+GitHub Pages地址不视为“中国大陆稳定访问”的验收结论。域名管理、访问地区与是否使用代理都应在正式使用的手机网络上复核。
 
 ## 本地浏览器验证
 
