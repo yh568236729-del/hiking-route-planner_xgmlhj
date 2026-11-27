@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#244c3b" />
+    <link rel="preconnect" href="https://mapapi.hkmapservice.gov.hk" crossorigin />
+    <meta name="description" content="三人同行的麦理浩径一二段两天两晚走营手册。真实三维地形、官方轨迹、正规营地、厕所补给和下撤路书，手机优先。" />
+    <title>麦理浩径一二段 · 山海走营手册</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23244c3b'/%3E%3Cpath d='M9 43 27 17 37 31 43 24 57 43M9 49h48' fill='none' stroke='%23fbfaf5' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="./assets/index-DIoKPCXR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-8wjdxNGs.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#itinerary">跳到每日路书</a>
+    <header class="site-header">
+      <a class="brand" href="#overview" aria-label="山海走营，回到总览"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="m3 25 13-20 10 15 5-8 7 13M3 31h35"/></svg><span>山海走营<small>麦理浩径一、二段</small></span></a>
+      <a class="header-action" href="./data/maclehose-1-2.gpx" download>下载轨迹</a>
+    </header>
+    <main>
+      <section class="hero" id="overview" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="location-line">香港 · 西贡东郊野公园</p>
+          <h1 id="hero-title">走过山海，<br>住进两晚风景。</h1>
+          <p class="hero-lede">麦理浩径第一、二段<br>三人同行的两天两晚走营手册</p>
+          <a class="primary-link" href="#map-section">打开路线地图</a>
+          <p class="hero-note">11:00 北潭涌起步 · 自带露营装备<br>第三天早晨收营离开</p>
+        </div>
+        <figure class="hero-photo"><img src="./images/ham-tin.webp" alt="从麦理浩径望向咸田湾沙滩与远处蚺蛇尖的真实景观" width="480" height="320" fetchpriority="high" /><figcaption>第二天会走过的海岸 · 咸田湾<br><span>Quince Pan 摄于2017年，景观参考照片</span></figcaption><span class="photo-route-label">浪茄 · 西湾 · 咸田 · 赤径</span></figure>
+      </section>
+      <div class="trip-strip" aria-label="行程概览"><div><strong>24.1<small> km</small></strong><span>官方两段基准里程</span></div><div><strong>2<small> 晚</small></strong><span>指定营地内露营</span></div><div><strong>3<small> 人</small></strong><span>按重装保守节奏</span></div><div class="strip-last"><strong>11:00</strong><span>第一天起步时间</span></div></div>
+      <nav class="section-nav" aria-label="攻略分区"><a href="#map-section">地图</a><a href="#itinerary">路书</a><a href="#camps">两晚营地</a><a href="#supplies">补给下撤</a><a href="#equipment">装备</a></nav>
+      <section class="intro-note content-width"><div class="note-icon" aria-hidden="true">!</div><div><strong>先确认营区，再把计划放进背包。</strong><p>浪茄有局部围封和 M021 改道，营地溪涧不等于稳定饮用水。地图上的营地针是参考位置，不是预留营位或可任意扎营的范围。</p><a href="https://www.hiking.gov.hk/news/" target="_blank" rel="noreferrer">查看最新官方设施公告</a></div></section>
+      <section class="map-section content-width" id="map-section" aria-labelledby="map-title">
+        <div class="section-heading"><div><p class="section-kicker">路线与地形</p><h2 id="map-title">先看清山路，再出发。</h2></div><a class="text-link" href="./data/routes.geojson" download>保存路线数据</a></div>
+        <div class="map-shell" id="map-shell">
+          <div class="map-toolbar"><label class="route-picker">路线<select id="route-select" aria-label="选择显示路线"><option value="all">完整一、二段</option><option value="mc_1">第一天 · 第一段</option><option value="mc_2">第二天 · 第二段</option></select></label><div class="map-actions"><button id="map-reset" type="button">复位</button><button id="map-tilt" type="button">俯仰</button><button id="map-fullscreen" type="button">全屏</button></div></div>
+          <div id="terrain-map" role="region" aria-label="麦理浩径一二段真实三维地形地图"></div>
+          <div class="map-status" id="map-status" role="status">正在加载路线与三维地形…</div>
+          <a class="landsd-credit" href="https://portal.csdi.gov.hk/csdi-webpage/apidoc/TopographicMapAPI" target="_blank" rel="noreferrer"><img src="./images/landsd-logo.jpg" width="28" height="28" alt="香港地政总署标志" loading="lazy"/><span>Map from Lands Department</span></a><div class="map-legend"><span><i class="line day-one"></i>第一段</span><span><i class="line day-two"></i>第二段</span><span><i class="line branch"></i>营地/下撤支线</span></div>
+        </div>
+        <div class="map-filters" aria-label="筛选地图点位"><button type="button" data-category="camp" aria-pressed="false">营地</button><button type="button" data-category="toilet" aria-pressed="false">厕所</button><button type="button" data-category="water" aria-pressed="false">饮用水</button><button type="button" data-category="shop" aria-pressed="false">士多补给</button><button type="button" data-category="exit" aria-pressed="false">下撤口</button></div>
+        <div class="map-filters" aria-label="快速定位行程节点"><button type="button" data-locate="start">定位起点</button><button type="button" data-locate="long-ke">第一晚营地</button><button type="button" data-locate="pak-tam-au">第二晚营地</button><button type="button" data-locate="finish">二段终点</button></div>
+        <p class="map-help">双指操作地图，单指滚动页面；点位可打开详情。三维地形来自真实高程，营区边界和临时改道以官方图及现场标识为准。</p>
+        <div id="route-metrics" class="route-metrics"></div>
+        <p class="map-help">主线官方累计：浪茄10.6km，北潭凹24.1km；坐标计算累计约10.11km、24.46km。另计营地往返及道路连接约2.12km，三天已绘合计约26.58km。临时改道及现场选营位会增加实际脚程。</p>
+        <div class="profile-panel"><div class="profile-heading"><h3>把爬升看在前面</h3><span>真实高程估算 · 不是GPS实测</span></div><div id="elevation-profile"></div></div>
+        <details class="points-disclosure"><summary>查看全部地图点位与来源 <span id="point-count"></span></summary><div id="point-list" class="point-list"></div></details>
+      </section>
+      <section class="itinerary-section" id="itinerary" aria-labelledby="itinerary-title"><div class="content-width"><div class="section-heading"><div><p class="section-kicker">每日路书</p><h2 id="itinerary-title">两天走完整，两晚有着落。</h2></div></div><p class="section-intro">这是行程节奏，不是必须赶上的打卡表。纯走、休息和扎营分别留时；体力、饮水或可见度不满足，就在最近可行点退出。</p><div id="day-plans"></div></div></section>
+      <section class="content-width camps-section" id="camps" aria-labelledby="camps-title"><div class="section-heading"><div><p class="section-kicker">两晚营地</p><h2 id="camps-title">帐篷只落在正规营区里。</h2></div></div><div id="camp-plans"></div></section>
+      <section class="supplies-section" id="supplies" aria-labelledby="supplies-title"><div class="content-width"><div class="section-heading"><div><p class="section-kicker">补给与下撤</p><h2 id="supplies-title">最重的功课，是把水算对。</h2></div></div><div class="water-plan"><div class="water-quantity"><span>起步携水规划算例</span><strong>6<small> L / 人</small></strong><p>三人约18升，约18公斤水重。<br>请把这部分重量真的装进负重预算。</p></div><div id="water-details"></div></div><div class="exit-grid" id="exit-plans"></div><div id="budget" class="budget"></div></div></section>
+      <section class="content-width equipment-section" id="equipment" aria-labelledby="gear-title"><div class="section-heading"><div><p class="section-kicker">装包与分工</p><h2 id="gear-title">每人自带，也互相照应。</h2></div><span class="save-label">勾选保存在当前浏览器</span></div><div class="gear-grid" id="gear-list"></div><div class="field-notes"><h3>三人的餐食先按自带算齐</h3><p>每人准备2份早餐、2份晚餐、2份午间路餐，三人共18份，再各带应急零食。D1午餐在起步前吃或途中用路餐；D2士多午餐若已确认，可替换一份自带路餐。晚餐选少水、少清洗方案，煮食水要计入携水预算。</p></div><div class="field-notes"><h3>出发前，再核对一次</h3><ul><li>营地和M021改道公告；只在指定且未围封的范围扎营。</li><li>实际天气、潮汐和日照；本页没有为未指定日期生成预报。</li><li>西湾/咸田瓶装水及餐食供应，北潭凹加水站是否正常。</li><li>下撤接驳与运营班次；街渡、快艇和临时车都不作无条件保证。</li><li>保存GPX及独立离线地图；头灯、电量、三人余水和紧急联系方式。紧急求助999，报告标距柱和坐标；提前了解官方HKSOS应用。</li><li>不投喂野猪和野牛，食物封装，所有垃圾自行带走。</li></ul></div></section>
+      <section class="sources-section content-width" id="sources"><div class="section-heading"><div><p class="section-kicker">资料与边界</p><h2>把出处，也一起带上。</h2></div><span class="save-label">核验日期 2026-11-27</span></div><div id="honest-limits" class="honest-limits"></div><details><summary>展开官方来源、地图和社区资料</summary><div id="source-list"></div></details><p class="credits">路线与设施：漁护署 / CSDI。底图：© Map from Lands Department，香港地政总署；支线路由：© OpenStreetMap contributors（ODbL）。地形：Mapzen / AWS Terrain Tiles；SRTM、GMTED2010 courtesy of USGS，ETOPO1 courtesy of NOAA。照片：<a href="https://commons.wikimedia.org/wiki/File:Ham_Tin_Wan_and_Sharp_Peak.jpg" target="_blank" rel="noreferrer">Quince Pan</a>，<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>，2017年摄，使用Neihou缩小转码版本；非当前营地现况。</p><p id="offline-status" class="offline-status" role="status">离线阅读包准备中；在线底图仍需要网络。</p></section>
+    </main>
+    <footer class="site-footer"><span>山海走营</span><p>路线可以提前看清，路上的判断仍留给当下。</p><a href="#overview">回到总览</a></footer>
+  </body>
+</html>
