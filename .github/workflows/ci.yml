@@ -8,12 +8,21 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: '24'
           cache: npm
-      - run: npm ci
+      - name: Install locked dependencies
+        shell: bash
+        run: |
+          set +e
+          npm ci 2>&1 | tee npm-ci.log
+          install_status=${PIPESTATUS[0]}
+          if [ "$install_status" -ne 0 ]; then
+            node -e "const fs=require('fs'); const tail=fs.readFileSync('npm-ci.log','utf8').split('\n').slice(-35).join('\n'); console.log('::error file=package-lock.json::'+tail.replace(/%/g,'%25').replace(/\r/g,'%0D').replace(/\n/g,'%0A'));"
+          fi
+          exit "$install_status"
       - run: npm run verify:selftest
       - run: npm run verify:content
       - run: npm run build
