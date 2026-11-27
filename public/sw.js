@@ -1,6 +1,6 @@
 const ROOT = new URL('./', self.location.href);
 const PREFIX = `maclehose-guide:${ROOT.pathname}:`;
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v3-map-a';
 const url = path => new URL(path, ROOT).href;
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(CACHE);
@@ -10,6 +10,10 @@ self.addEventListener('install', event => event.waitUntil((async () => {
     .map(m => new URL(m[1], ROOT))
     .filter(u => u.origin === ROOT.origin && u.pathname.includes('/assets/'))
     .map(u => u.href);
+  try {
+    const manifest = await fetch(url('offline-assets.json'));
+    if (manifest.ok) for (const path of await manifest.json()) assets.push(url(path));
+  } catch { /* Development previews do not have the production asset manifest. */ }
   await cache.put(ROOT, new Response(html, {headers:{'Content-Type':'text/html;charset=utf-8'}}));
   await cache.addAll([...new Set(['data/guide.json','data/routes.geojson','data/maclehose-1-2.gpx','images/ham-tin.webp','images/landsd-logo.jpg'].map(url).concat(assets))]);
   self.skipWaiting();

@@ -8,6 +8,8 @@
 
 为3人制作的手机走营攻略：D1 11:00北潭涌起步，两天完成完整一、二段，两晚以浪茄湾、北潭凹官方指定营地为主选，D3早晨离开。真实DEM三维、8048点官方路线、33处设施/补给点、营地支线、海拔剖面和离线路书。
 
+手机地图A方案：默认平面、北朝上；可切换香港官方影像及真实三维，叠加官方中文地名。正文预览便于上下滚动，点“打开地图”进入单指拖动/双指缩放的独立地图，返回时恢复阅读位置。营地、厕所、饮水、补给和下撤可组合筛选且保持视角；近点聚合，点位详情固定在地图底部，支持列表选择及原有来源/高德定位。
+
 此版本可以部署到独立域名根目录，也可以部署到GitHub Pages项目子目录。CSS、JS、照片、轨迹、DEM均随站点部署；不依赖Google、在线字体或运行时GitHub/raw域名资源。唯一在线底图依赖为香港地政总署官方API；外部点位定位为高德URI，显式使用WGS84坐标参数。
 
 ## 安装与构建
@@ -70,6 +72,7 @@ npm run verify:portability
 # Windows PowerShell
 $env:GUIDE_URL='http://127.0.0.1:4183/hiking-route-planner_xgmlhj/'
 npm run verify:browser
+npm run verify:mobile-map
 ```
 
 使用系统Chrome，不模拟地图数据。部署后把GUIDE_URL改为真正分享地址，再从实际大陆网络冷启动测试首页、图片、底图、DEM、地图交互和离线恢复，保存当次结果。
@@ -85,6 +88,6 @@ npm run verify:browser
 
 ## 署名
 
-官方路线与设施：香港漁护署/CSDI。底图：Map from Lands Department，香港地政总署。支线：©OpenStreetMap contributors，ODbL，FOSSGIS Valhalla步行路由，非实地踏勘。DEM：Mapzen/AWS Terrain，USGS SRTM/GMTED2010、NOAA ETOPO1。照片Quince Pan摄于2017-01-10，CC BY-SA4.0，使用Neihou缩小转码版本；不是当前营地状态。自有代码MIT，第三方数据、标志和照片保留原许可。
+官方路线与设施：香港漁护署/CSDI。底图、影像和中文地名：Map / Aerial Photograph from Lands Department，香港地政总署。支线：©OpenStreetMap contributors，ODbL，FOSSGIS Valhalla步行路由，非实地踏勘。DEM：Mapzen/AWS Terrain，USGS SRTM/GMTED2010、NOAA ETOPO1。图标：Lucide，ISC。照片Quince Pan摄于2017-01-10，CC BY-SA4.0，使用Neihou缩小转码版本；不是当前营地状态。自有代码MIT，第三方数据、标志和照片保留原许可。
 
 内部任务指令、个人工作路径、账户配置、日志和凭据不进入此公开仓库。旧版本完整验收证据保留在本地交付包中，本仓库仅保留可公开复现的校验脚本与数据。

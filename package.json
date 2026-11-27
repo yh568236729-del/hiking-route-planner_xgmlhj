@@ -10,9 +10,11 @@
     "verify:content": "node qa/content-check.mjs",
     "verify:browser": "node qa/browser-check.mjs",
     "verify:selftest": "node qa/selftest.mjs",
-    "verify:portability": "node qa/portability-check.mjs"
+    "verify:portability": "node qa/portability-check.mjs",
+    "verify:mobile-map": "node qa/mobile-map-check.mjs"
   },
   "dependencies": {
+    "lucide": "1.82.0",
     "maplibre-gl": "6.19.0"
   },
   "devDependencies": {

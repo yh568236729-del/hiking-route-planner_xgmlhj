@@ -20,6 +20,7 @@
 | 依赖 | 版本 | 用途 |
 |---|---|---|
 | maplibre-gl | 6.19.0 | 真正DEM地形、地图及点位交互 |
+| lucide | 1.82.0 | 随站点打包的营地、厕所、饮水等图标，ISC许可 |
 | vite | 8.4.0 | 本地服务与静态构建 |
 | playwright | 1.65.1 | 本机Chrome真实浏览器验收 |
 | pngjs | 7.0.0 | 读取Terrarium真实海拔 |
@@ -27,4 +28,4 @@
 | @napi-rs/canvas | 1.2.1 | 渲染官方PDF供视觉核对 |
 | fast-xml-parser | 5.12.1 | 轨迹格式研究工具，未进入前端产物 |
 
-精确传递依赖见package-lock.json；运行 `npm ci` 复现。最终前端只包含MapLibre及项目代码；研究工具不打入前端。MapLibre 6的Vite worker按官方文档使用 `?worker&url` 与 `setWorkerUrl`，避免仅出现空画布。
+精确传递依赖见package-lock.json；运行 `npm ci` 复现。最终前端包含MapLibre、使用到的Lucide图标及项目代码；研究工具不打入前端。MapLibre 6的Vite worker按官方文档使用 `?worker&url` 与 `setWorkerUrl`，避免仅出现空画布。
