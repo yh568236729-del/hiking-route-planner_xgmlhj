@@ -8,8 +8,8 @@
     <meta name="description" content="三人同行的麦理浩径一二段两天两晚走营手册。真实三维地形、官方轨迹、正规营地、厕所补给和下撤路书，手机优先。" />
     <title>麦理浩径一二段 · 山海走营手册</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23244c3b'/%3E%3Cpath d='M9 43 27 17 37 31 43 24 57 43M9 49h48' fill='none' stroke='%23fbfaf5' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-DIoKPCXR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-8wjdxNGs.css">
+    <script type="module" crossorigin src="./assets/index-C9vLmfKB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DGLsTj4x.css">
   </head>
   <body>
     <a class="skip-link" href="#itinerary">跳到每日路书</a>
@@ -34,14 +34,17 @@
       <section class="map-section content-width" id="map-section" aria-labelledby="map-title">
         <div class="section-heading"><div><p class="section-kicker">路线与地形</p><h2 id="map-title">先看清山路，再出发。</h2></div><a class="text-link" href="./data/routes.geojson" download>保存路线数据</a></div>
         <div class="map-shell" id="map-shell">
-          <div class="map-toolbar"><label class="route-picker">路线<select id="route-select" aria-label="选择显示路线"><option value="all">完整一、二段</option><option value="mc_1">第一天 · 第一段</option><option value="mc_2">第二天 · 第二段</option></select></label><div class="map-actions"><button id="map-reset" type="button">复位</button><button id="map-tilt" type="button">俯仰</button><button id="map-fullscreen" type="button">全屏</button></div></div>
-          <div id="terrain-map" role="region" aria-label="麦理浩径一二段真实三维地形地图"></div>
-          <div class="map-status" id="map-status" role="status">正在加载路线与三维地形…</div>
-          <a class="landsd-credit" href="https://portal.csdi.gov.hk/csdi-webpage/apidoc/TopographicMapAPI" target="_blank" rel="noreferrer"><img src="./images/landsd-logo.jpg" width="28" height="28" alt="香港地政总署标志" loading="lazy"/><span>Map from Lands Department</span></a><div class="map-legend"><span><i class="line day-one"></i>第一段</span><span><i class="line day-two"></i>第二段</span><span><i class="line branch"></i>营地/下撤支线</span></div>
+          <div class="map-toolbar"><label class="route-picker"><span class="visually-hidden">查看行程范围</span><select id="route-select" aria-label="选择显示路线"><option value="all">全部两段</option><option value="mc_1">第一段</option><option value="mc_2">第二段</option></select></label><div class="map-actions"><button id="map-reset" type="button" aria-label="查看全程">全程</button><button id="map-points" type="button">点位</button><button id="map-fullscreen" class="map-open" type="button">打开地图</button></div></div>
+          <div class="map-view"><div class="map-viewport">
+            <div id="terrain-map" role="region" aria-label="麦理浩径路线地图，可切换影像和真实三维地形"></div>
+            <div class="map-view-options"><div class="basemap-options" role="group" aria-label="底图"><button type="button" data-basemap="map" aria-pressed="true">地图</button><button type="button" data-basemap="imagery" aria-pressed="false">影像</button></div><button id="map-tilt" type="button" aria-pressed="false" aria-label="当前平面视图，切换至三维"><span data-view="2d" class="is-current">2D</span><span aria-hidden="true">/</span><span data-view="3d">3D</span></button></div>
+            <div class="map-status" id="map-status" role="status">正在加载地图与地形…</div>
+          </div><div class="map-credit"><img src="./images/landsd-logo.jpg" width="28" height="28" alt="香港地政总署标志" loading="lazy"/><span><span id="basemap-credit">Map from Lands Department</span><small>地形 Mapzen / AWS</small></span><details id="map-sources"><summary>来源</summary><div><p>Map / Aerial Photograph from Lands Department</p><p>地形：Mapzen / AWS Terrain，USGS SRTM、GMTED2010，NOAA ETOPO1。</p><p>路线：漁护署 / CSDI。支线：© OpenStreetMap contributors，ODbL。</p><a href="https://portal.csdi.gov.hk/csdi-webpage/apidoc/ImageryMapAPI" target="_blank" rel="noreferrer">官方影像与版权说明</a></div></details></div></div>
+          <div class="map-filters" aria-label="组合筛选地图点位"><button type="button" data-category="camp" aria-pressed="false">营地</button><button type="button" data-category="toilet" aria-pressed="false">厕所</button><button type="button" data-category="water" aria-pressed="false">饮水</button><button type="button" data-category="shop" aria-pressed="false">补给</button><button type="button" data-category="exit" aria-pressed="false">下撤</button></div>
         </div>
-        <div class="map-filters" aria-label="筛选地图点位"><button type="button" data-category="camp" aria-pressed="false">营地</button><button type="button" data-category="toilet" aria-pressed="false">厕所</button><button type="button" data-category="water" aria-pressed="false">饮用水</button><button type="button" data-category="shop" aria-pressed="false">士多补给</button><button type="button" data-category="exit" aria-pressed="false">下撤口</button></div>
-        <div class="map-filters" aria-label="快速定位行程节点"><button type="button" data-locate="start">定位起点</button><button type="button" data-locate="long-ke">第一晚营地</button><button type="button" data-locate="pak-tam-au">第二晚营地</button><button type="button" data-locate="finish">二段终点</button></div>
-        <p class="map-help">双指操作地图，单指滚动页面；点位可打开详情。三维地形来自真实高程，营区边界和临时改道以官方图及现场标识为准。</p>
+        <div class="map-legend"><span><i class="line day-one"></i>第一段 10.6km</span><span><i class="line day-two"></i>第二段 13.5km</span><span><i class="line branch"></i>支线另计</span></div>
+        <div class="map-stops" aria-label="快速定位行程节点"><button type="button" data-locate="start">起点</button><button type="button" data-locate="long-ke">第一晚</button><button type="button" data-locate="pak-tam-au">第二晚</button><button type="button" data-locate="finish">终点</button></div>
+        <p class="map-help">点“打开地图”进入单指拖动模式，双指可缩放、旋转。数字图钉表示附近有多处点位；可组合筛选厕所、饮水等设施。营区边界及改道以现场标识为准。</p>
         <div id="route-metrics" class="route-metrics"></div>
         <p class="map-help">主线官方累计：浪茄10.6km，北潭凹24.1km；坐标计算累计约10.11km、24.46km。另计营地往返及道路连接约2.12km，三天已绘合计约26.58km。临时改道及现场选营位会增加实际脚程。</p>
         <div class="profile-panel"><div class="profile-heading"><h3>把爬升看在前面</h3><span>真实高程估算 · 不是GPS实测</span></div><div id="elevation-profile"></div></div>
